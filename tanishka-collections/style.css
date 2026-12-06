@@ -1,0 +1,931 @@
+/*=====================================================
+TANISHKA COLLECTIONS
+Premium Boutique Website
+=====================================================*/
+
+/*==========================
+GOOGLE VARIABLES
+==========================*/
+
+:root{
+
+    --gold:#C9A34E;
+    --gold-dark:#B88F36;
+    --white:#ffffff;
+    --cream:#FFF8F1;
+    --text:#2F2F2F;
+    --glass:rgba(255,255,255,.28);
+
+}
+
+/*==========================
+RESET
+==========================*/
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+
+    font-family:'Poppins',sans-serif;
+    background:var(--cream);
+    overflow-x:hidden;
+
+}
+
+img{
+
+    display:block;
+    max-width:100%;
+
+}
+
+a{
+
+    text-decoration:none;
+
+}
+
+ul{
+
+    list-style:none;
+
+}
+
+/*==========================
+HEADER
+==========================*/
+
+header{
+
+    position:fixed;
+
+    top:25px;
+
+    left:0;
+
+    width:100%;
+
+    z-index:999;
+
+}
+
+/*==========================
+NAVBAR
+==========================*/
+
+.navbar{
+
+    width: 96%;
+
+    max-width:1800px;
+
+    height:100px;
+
+    margin:auto;
+
+    border-radius:48px;
+
+    display:flex;
+
+    align-items:center;
+
+    justify-content:space-between;
+
+    padding:0 45px;
+
+    background:rgba(255, 248, 241, 0.174);
+
+    backdrop-filter:blur(28px);
+
+    -webkit-backdrop-filter:blur(28px);
+
+    border:1px solid rgba(250, 249, 249, 0.621);
+
+    box-shadow:0 15px 40px rgba(0,0,0,.08);
+
+}
+
+/*==========================
+LOGO
+==========================*/
+
+.logo img{
+
+    width:350px;
+
+    transition:.35s;
+
+}
+
+.logo img:hover{
+
+    transform:scale(1.04);
+
+}
+
+/*==========================
+MENU
+==========================*/
+
+.nav-links{
+
+    display:flex;
+
+    gap:48px;
+
+}
+
+.nav-links a{
+
+    color:var(--text);
+
+    font-size:18px;
+
+    font-weight:500;
+
+    transition:.3s;
+
+    position:relative;
+
+}
+
+.nav-links a::after{
+
+    content:"";
+
+    position:absolute;
+
+    left:0;
+
+    bottom:-8px;
+
+    width:0;
+
+    height:2px;
+
+    background:var(--gold);
+
+    transition:.35s;
+
+}
+
+.nav-links a:hover{
+
+    color:var(--gold);
+
+}
+
+.nav-links a:hover::after{
+
+    width:100%;
+
+}
+
+.active{
+
+    color:var(--gold)!important;
+
+}
+
+/*==========================
+BOOK BUTTON
+==========================*/
+
+.book-btn{
+
+    padding:11px 13px;
+
+    border-radius:40px;
+
+    background:var(--gold);
+
+    color:white;
+
+    font-weight:500;
+
+    transition:.35s;
+
+    box-shadow:0 10px 25px rgba(201,163,78,.35);
+
+}
+
+.book-btn:hover{
+
+    background:var(--gold-dark);
+
+    transform:translateY(-3px);
+
+}
+
+/*==========================
+MOBILE MENU BUTTON
+==========================*/
+
+.menu-btn{
+
+    display:none;
+
+    font-size:36px;
+
+    cursor:pointer;
+
+}
+
+/*==========================
+HERO
+==========================*/
+
+.hero{
+
+    position:relative;
+
+    width:100%;
+
+    height:100vh;
+
+    overflow:hidden;
+
+}
+
+/*==========================
+HERO IMAGE
+==========================*/
+
+.hero-image{
+
+    object-fit:cover;
+
+    object-position:right center;
+
+}
+
+/*==========================
+OVERLAY
+==========================*/
+
+.hero-overlay{
+
+    position:absolute;
+
+    inset:0;
+
+    background:linear-gradient(
+
+        90deg,
+
+        rgba(0,0,0,.55) 0%,
+
+        rgba(0,0,0,.25) 30%,
+
+        rgba(0,0,0,0) 60%
+
+    );
+
+}
+
+/*==========================
+CONTENT
+==========================*/
+
+.hero-content{
+
+    position:absolute;
+    font-size: 1px;
+
+    top:60%;
+
+    left:9%;
+
+    transform:translateY(-50%);
+
+    width:500px;
+
+    color:white;
+
+}
+
+.hero-content {
+
+    font-family:'Playfair Display',serif;
+
+    font-size:58px;
+
+    font-weight:600;
+
+    line-height:1.08;
+
+}
+
+.hero-content span{
+
+    display:block;
+
+    color:var(--gold);
+
+}
+
+.hero-line{
+
+    width:210px;
+
+    height:3px;
+
+    background:var(--gold);
+
+    margin:30px ;
+    margin-bottom: 20px;
+    margin-left: 4px;
+
+}
+
+
+.hero-content p{
+
+    font-size:11px;
+
+    line-height:18px;
+
+    color:#f5f5f5;
+
+    max-width:500px;
+
+}
+
+/*==========================
+BUTTONS
+(Part 2)
+==========================*/
+/*======================================================
+PART 2
+Buttons • Scroll • WhatsApp • Responsive • Animations
+======================================================*/
+
+
+/*==============================
+HERO BUTTONS
+==============================*/
+
+.hero-buttons{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:22px;
+
+    margin-top:28px;
+
+    flex-wrap:wrap;
+
+}
+
+.btn{
+
+    display:inline-flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    min-width:220px;
+
+    height:60px;
+
+    border-radius:50px;
+
+    font-size:17px;
+
+    font-weight:500;
+
+    transition:.35s;
+
+}
+
+.gold{
+
+    background:var(--gold);
+
+    color:#fff;
+
+    box-shadow:0 15px 35px rgba(201,163,78,.35);
+
+}
+
+.gold:hover{
+
+    background:var(--gold-dark);
+
+    transform:translateY(-4px);
+
+}
+
+.outline{
+
+    color:#fff;
+
+    border:2px solid rgba(255,255,255,.9);
+
+}
+
+.outline:hover{
+
+    background:#fff;
+
+    color:var(--text);
+
+}
+
+
+/*==============================
+SCROLL INDICATOR
+==============================*/
+
+.scroll{
+
+    position:absolute;
+
+    left:50%;
+
+    bottom:25px;
+
+    transform:translateX(-50%);
+
+    display:flex;
+
+    flex-direction:column;
+
+    align-items:center;
+
+    color:#fff;
+
+    gap:10px;
+
+    letter-spacing:4px;
+
+    font-size:12px;
+
+}
+
+.mouse{
+
+    width:28px;
+
+    height:48px;
+
+    border:2px solid white;
+
+    border-radius:30px;
+
+    display:flex;
+
+    justify-content:center;
+
+}
+
+.wheel{
+
+    width:4px;
+
+    height:8px;
+
+    border-radius:50px;
+
+    background:white;
+
+    margin-top:8px;
+
+    animation:scroll 1.6s infinite;
+
+}
+
+@keyframes scroll{
+
+0%{
+
+opacity:1;
+
+transform:translateY(0);
+
+}
+
+100%{
+
+opacity:0;
+
+transform:translateY(15px);
+
+}
+
+}
+
+
+/*==============================
+WHATSAPP
+==============================*/
+
+.whatsapp{
+
+    position:fixed;
+
+    right:25px;
+
+    bottom:25px;
+
+    width:62px;
+
+    height:62px;
+
+    border-radius:50%;
+
+    background:#25D366;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    color:white;
+
+    font-weight:600;
+
+    box-shadow:0 12px 30px rgba(0,0,0,.20);
+
+    z-index:999;
+
+    transition:.35s;
+
+}
+
+.whatsapp:hover{
+
+    transform:scale(1.08);
+
+}
+
+
+/*==============================
+SCROLL NAVBAR
+==============================*/
+
+header.scrolled{
+
+    top:15px;
+
+}
+
+header.scrolled .navbar{
+
+    background:rgba(255,255,255,.92);
+
+    box-shadow:0 15px 40px rgba(0,0,0,.10);
+
+}
+
+
+/*==============================
+ANIMATION
+==============================*/
+
+.hero-content{
+
+    animation:fadeUp 1s ease;
+
+}
+
+@keyframes fadeUp{
+
+from{
+
+opacity:0;
+
+transform:translate(-30px,-45%);
+
+}
+
+to{
+
+opacity:1;
+
+transform:translate(0,-50%);
+
+}
+
+}
+
+
+/*==============================
+LARGE LAPTOP
+==============================*/
+
+@media(max-width:1600px){
+
+.hero-content{
+
+left:7%;
+
+}
+
+.hero-content h1{
+
+font-size:70px;
+
+}
+
+.hero-content p{
+
+font-size:19px;
+
+line-height:34px;
+
+}
+
+.nav-links{
+
+gap:35px;
+
+}
+
+}
+
+
+/*==============================
+LAPTOP
+==============================*/
+
+@media(max-width:1200px){
+
+.navbar{
+
+height:100px;
+
+padding:0 30px;
+
+}
+
+.logo img{
+
+width:200px;
+
+}
+
+.nav-links{
+
+gap:28px;
+
+}
+
+.book-btn{
+
+padding:15px 28px;
+
+}
+
+.hero-content{
+
+width:500px;
+
+}
+
+.hero-content h1{
+
+font-size:60px;
+
+}
+
+.hero-content p{
+
+font-size:18px;
+
+line-height:32px;
+
+}
+
+}
+
+
+/*==============================
+TABLET
+==============================*/
+
+@media(max-width:992px){
+
+.nav-links{
+
+display:none;
+
+}
+
+.book-btn{
+
+display:none;
+
+}
+
+.menu-btn{
+
+display:block;
+
+}
+
+.navbar{
+
+height:85px;
+
+border-radius:25px;
+
+}
+
+.logo img{
+
+width:180px;
+
+}
+
+.hero-content{
+
+left:6%;
+
+width:90%;
+
+}
+
+.hero-content h1{
+
+font-size:50px;
+
+}
+
+.hero-content p{
+
+max-width:500px;
+
+font-size:17px;
+
+line-height:30px;
+
+}
+
+.hero-buttons{
+
+flex-direction:column;
+
+align-items:flex-start;
+
+}
+
+.btn{
+
+width:230px;
+
+}
+
+.scroll{
+
+display:none;
+
+}
+
+}
+
+
+/*==============================
+PHONE
+==============================*/
+
+@media(max-width:768px){
+
+header{
+
+top:10px;
+
+}
+
+.navbar{
+
+width:94%;
+
+height:72px;
+
+padding:0 18px;
+
+}
+
+.logo img{
+
+width:150px;
+
+}
+
+.hero{
+
+height:100svh;
+
+}
+
+.hero-overlay{
+
+background:linear-gradient(
+
+180deg,
+
+rgba(0,0,0,.65),
+
+rgba(0,0,0,.20)
+
+);
+
+}
+
+.hero-content{
+
+left:6%;
+
+right:6%;
+
+width:auto;
+
+top:55%;
+
+}
+
+.hero-content h1{
+
+font-size:40px;
+
+}
+
+.hero-content p{
+
+font-size:16px;
+
+line-height:28px;
+
+}
+
+.hero-line{
+
+width:120px;
+
+margin:25px 0;
+
+}
+
+.btn{
+
+width:220px;
+
+height:56px;
+
+}
+
+.whatsapp{
+
+width:55px;
+
+height:55px;
+
+right:18px;
+
+bottom:18px;
+
+}
+
+}
+
+
+/*==============================
+SMALL PHONE
+==============================*/
+
+@media(max-width:480px){
+
+.hero-content h1{
+
+font-size:34px;
+
+}
+
+.hero-content p{
+
+font-size:15px;
+
+line-height:26px;
+
+}
+
+.logo img{
+
+width:130px;
+
+}
+
+}
